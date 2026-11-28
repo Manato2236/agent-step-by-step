@@ -1,0 +1,37 @@
+# agent-step-by-step
+
+Qiitaの一人アドカレ「[AIエージェントくん育成しちゃうぞ Advent Calendar 2026](https://qiita.com/advent-calendar/2026/agent-step-by-step)」のサンプルコードです。
+
+1日1機能ずつ、AIエージェントにできることを増やしていきます。記事の公開に合わせて、その日のコードを `examples/dayNN/` に追加していきます。
+
+## 必要なもの
+
+- Python 3.10以上
+- AWSアカウントと認証情報（AWS CLIのプロファイルなど）
+- Amazon Bedrockを呼び出せるIAM権限
+
+## 動かし方
+
+```bash
+cd examples/day02
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python main.py
+```
+
+AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル名 python main.py` のように実行します。
+
+## 日ごとのコード
+
+| Day | 記事 | コード |
+|---|---|---|
+
+## 注意
+
+- 学習用のサンプルです。本番環境で使うときは、権限やセキュリティを別途検討してください。
+- AWSの利用料金がかかる場合があります。作ったリソースは、試し終わったら削除してください。
+
+## ライセンス
+
+[MIT](LICENSE)

@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 認証情報・環境変数（絶対にコミットしない）
+.env
+.env.*
+*.pem
+
+# Node / CDK / AgentCore CLI
+node_modules/
+cdk.out/
+
+# OS / エディタ
+.DS_Store
+.vscode/
