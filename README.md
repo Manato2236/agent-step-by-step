@@ -26,6 +26,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 
 | Day | 記事 | コード |
 |---|---|---|
+| 02 | [PythonからAmazon BedrockのAIモデルを呼び出してみる](https://qiita.com/manaty/items/ad886e0c0a4af5099f7f) | [examples/day02](examples/day02) |
 
 ## 注意
 
