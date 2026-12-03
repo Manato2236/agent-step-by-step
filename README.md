@@ -28,6 +28,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 |---|---|---|
 | 02 | [PythonからAmazon BedrockのAIモデルを呼び出してみる](https://qiita.com/manaty/items/ad886e0c0a4af5099f7f) | [examples/day02](examples/day02) |
 | 03 | [Strands AgentsではじめてのAIエージェントを作ってみよう！](https://qiita.com/manaty/items/6a900c6e0b6e55bc72bc) | [examples/day03](examples/day03) |
+| 04 | [システムプロンプトでAIエージェントの役割や話し方を変えてみる](https://qiita.com/manaty/items/666d7925f72f2a3616ef) | [examples/day04](examples/day04) |
 
 ## 注意
 
