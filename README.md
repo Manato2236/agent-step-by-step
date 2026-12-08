@@ -33,6 +33,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 | 06 | [gitのコミットからAIエージェントに日報を書いてもらってみた](https://qiita.com/manaty/items/bb3fa7fc5d07b38f7a7e) | [examples/day06](examples/day06) |
 | 07 | [構造化出力でAIエージェントの出力をJSONで受け取ってみる](https://qiita.com/manaty/items/fe7ec757492e873a222e) | [examples/day07](examples/day07) |
 | 08 | [RAGでAIエージェントにマニュアルを調べてから答えてもらう](https://qiita.com/manaty/items/39e27399f7b8832b9cbb) | [examples/day08](examples/day08) |
+| 09 | [会話履歴でAIエージェントと続けて話せるチャットにしてみる](https://qiita.com/manaty/items/790b0c61e22a5c496b70) | [examples/day09](examples/day09) |
 
 ## 注意
 
