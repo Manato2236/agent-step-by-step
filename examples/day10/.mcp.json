@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "manual": {
+      "command": "python",
+      "args": ["manual_server.py"],
+      "env": {
+        "KNOWLEDGE_BASE_ID": "${KNOWLEDGE_BASE_ID}",
+        "AWS_PROFILE": "${AWS_PROFILE}"
+      }
+    }
+  }
+}
