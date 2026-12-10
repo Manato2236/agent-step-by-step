@@ -35,6 +35,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 | 08 | [RAGでAIエージェントにマニュアルを調べてから答えてもらう](https://qiita.com/manaty/items/39e27399f7b8832b9cbb) | [examples/day08](examples/day08) |
 | 09 | [会話履歴でAIエージェントと続けて話せるチャットにしてみる](https://qiita.com/manaty/items/790b0c61e22a5c496b70) | [examples/day09](examples/day09) |
 | 10 | [自作ツールをMCPサーバーにしてClaude Codeからも使ってみる](https://qiita.com/manaty/items/179933e357e8b1d9952d) | [examples/day10](examples/day10) |
+| 11 | [AgentCore Gatewayを使ってAWSの上のツールをAIエージェントにつないでみる](https://qiita.com/manaty/items/4611eab88ff020632c70) | [examples/day11](examples/day11) |
 
 ## 注意
 
