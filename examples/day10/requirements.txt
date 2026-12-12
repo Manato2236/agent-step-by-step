@@ -1,2 +1,2 @@
-strands-agents==1.68.0
+strands-agents==1.69.0
 mcp==2.3.0
