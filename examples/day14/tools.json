@@ -1,0 +1,19 @@
+[
+  {
+    "name": "send_message",
+    "description": "お店のスタッフ（店長など）に連絡のメッセージを送ります。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "to": {"type": "string", "description": "送る相手の名前（例：店長の山田さん）"},
+        "text": {"type": "string", "description": "送るメッセージの本文"}
+      },
+      "required": ["to", "text"]
+    }
+  },
+  {
+    "name": "approve_message",
+    "description": "人が送信を承認したことを記録します。人の確認が取れたときだけ、プログラムから呼びます。",
+    "inputSchema": {"type": "object", "properties": {}}
+  }
+]

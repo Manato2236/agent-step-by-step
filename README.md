@@ -38,6 +38,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 | 11 | [AgentCore Gatewayを使ってAWSの上のツールをAIエージェントにつないでみる](https://qiita.com/manaty/items/4611eab88ff020632c70) | [examples/day11](examples/day11) |
 | 12 | [AgentCore GatewayでナレッジベースとWeb検索を組み合わせてみた話](https://qiita.com/manaty/items/e675854d58fb5370fce1) | [examples/day12](examples/day12) |
 | 13 | [守護ってみせるッ…！AgentCore Policyでプロンプトインジェクションからな…！](https://qiita.com/manaty/items/4ca0012caf95456e2901) | [examples/day13](examples/day13) |
+| 14 | [テンポラルポリシーで承認なしの操作を止めてみようよという話](https://qiita.com/manaty/items/97a46a4a08e10892e9b2) | [examples/day14](examples/day14) |
 
 ## 注意
 
