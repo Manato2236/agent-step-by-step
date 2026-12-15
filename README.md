@@ -40,6 +40,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 | 13 | [守護ってみせるッ…！AgentCore Policyでプロンプトインジェクションからな…！](https://qiita.com/manaty/items/4ca0012caf95456e2901) | [examples/day13](examples/day13) |
 | 14 | [テンポラルポリシーで承認なしの操作を止めてみようよという話](https://qiita.com/manaty/items/97a46a4a08e10892e9b2) | [examples/day14](examples/day14) |
 | 15 | [AgentCore EvaluationsでAIエージェントの動きをテストしてみた](https://qiita.com/manaty/items/9f4a80d7bf21f31f6554) | [examples/day15](examples/day15) |
+| 16 | [手元のAIエージェントをAgentCore Runtimeに引っ越してみた](https://qiita.com/manaty/items/25d3fa77ad730e567117) | [examples/day16](examples/day16) |
 
 ## 注意
 
