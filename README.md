@@ -43,6 +43,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 | 16 | [手元のAIエージェントをAgentCore Runtimeに引っ越してみた](https://qiita.com/manaty/items/25d3fa77ad730e567117) | [examples/day16](examples/day16) |
 | 17 | [忘れないで…！！AgentCore MemoryでAIエージェントくんに記憶を授けてみた話](https://qiita.com/manaty/items/a824fc71150962e21549) | [examples/day17](examples/day17) |
 | 18 | [さっき何してたの？AgentCore ObservabilityでAIエージェントの動きを観察してみた](https://qiita.com/manaty/items/b60680775d1cfaf992fb) | [examples/day18](examples/day18) |
+| 19 | [AgentCore RuntimeからAIエージェントの動きをストリーミングで返してみた話](https://qiita.com/manaty/items/cfc2d3fc76af2fcbff38) | [examples/day19](examples/day19) |
 
 ## 注意
 
