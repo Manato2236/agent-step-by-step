@@ -1,0 +1,63 @@
+{
+  "name": "AdventAgent",
+  "version": 2,
+  "managedBy": "CDK",
+  "runtimes": [
+    {
+      "name": "assistant",
+      "description": "Day 21: アルバイトのアシスタント（ログインした人のトークンで Gateway のツールを使う）",
+      "build": "CodeZip",
+      "entrypoint": "main.py",
+      "codeLocation": "app/assistant",
+      "runtimeVersion": "PYTHON_3_14",
+      "envVars": [
+        {
+          "name": "GATEWAY_URL",
+          "value": "<Gateway の URL>"
+        }
+      ],
+      "protocol": "HTTP",
+      "requestHeaderAllowlist": [
+        "Authorization"
+      ],
+      "authorizerType": "CUSTOM_JWT",
+      "authorizerConfiguration": {
+        "customJwtAuthorizer": {
+          "discoveryUrl": "https://cognito-idp.ap-northeast-1.amazonaws.com/<ユーザープール ID>/.well-known/openid-configuration",
+          "allowedClients": [
+            "<アプリクライアント ID>"
+          ]
+        }
+      }
+    }
+  ],
+  "memories": [
+    {
+      "name": "ShiftMemory",
+      "description": "Day 17: アルバイトの人ごとの好みや事情を覚える",
+      "eventExpiryDuration": 30,
+      "strategies": [
+        {
+          "type": "USER_PREFERENCE",
+          "namespaceTemplates": [
+            "/users/{actorId}/preferences"
+          ]
+        },
+        {
+          "type": "SEMANTIC",
+          "namespaceTemplates": [
+            "/users/{actorId}/facts"
+          ]
+        }
+      ]
+    }
+  ],
+  "knowledgeBases": [],
+  "credentials": [],
+  "evaluators": [],
+  "onlineEvalConfigs": [],
+  "agentCoreGateways": [],
+  "policyEngines": [],
+  "configBundles": [],
+  "harnesses": []
+}

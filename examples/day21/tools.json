@@ -1,0 +1,13 @@
+[
+  {
+    "name": "get_staff_contact",
+    "description": "お店のスタッフの電話番号を調べます。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string", "description": "調べたいスタッフの名前（例：Aさん、Bさん、山田さん）"}
+      },
+      "required": ["name"]
+    }
+  }
+]
