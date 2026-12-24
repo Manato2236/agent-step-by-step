@@ -1,0 +1,412 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  background: #fffdf9;
+  box-shadow: 0 0 40px rgba(60, 40, 20, 0.08);
+}
+
+/* ヘッダー */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #eee5d8;
+  background: #fffdf9;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8a5a3b, #c08552);
+  font-size: 20px;
+}
+.title {
+  font-weight: 700;
+  font-size: 16px;
+}
+.subtitle {
+  font-size: 12px;
+  color: #8b7d6b;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+}
+select,
+button.ghost {
+  font: inherit;
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid #e2d6c4;
+  background: #fff;
+  color: #4a3b2c;
+  cursor: pointer;
+}
+
+/* メッセージ */
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.row.user {
+  justify-content: flex-end;
+}
+.avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #f1e4d3;
+  font-size: 16px;
+}
+.bubble {
+  max-width: 78%;
+  padding: 12px 16px;
+  border-radius: 18px;
+  line-height: 1.7;
+  font-size: 15px;
+}
+.user .bubble {
+  background: #8a5a3b;
+  color: #fff;
+  border-bottom-right-radius: 6px;
+}
+.assistant .bubble {
+  background: #fff;
+  border: 1px solid #eee5d8;
+  border-top-left-radius: 6px;
+}
+
+/* AIエージェントが今していること */
+.step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin: 4px 0 8px;
+  padding: 5px 12px 5px 8px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.step.running {
+  background: #fff4e0;
+  color: #a5641a;
+}
+.step.finished {
+  background: #edf6ea;
+  color: #3d7a2e;
+}
+.step .icon {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+}
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #f0c98a;
+  border-top-color: #a5641a;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.thinking {
+  color: #8b7d6b;
+  font-size: 14px;
+}
+.dots::after {
+  content: '';
+  animation: dots 1.2s steps(4, end) infinite;
+}
+@keyframes dots {
+  0% { content: ''; }
+  25% { content: '.'; }
+  50% { content: '..'; }
+  75% { content: '...'; }
+}
+.markdown > :first-child {
+  margin-top: 0;
+}
+.markdown > :last-child {
+  margin-bottom: 0;
+}
+.markdown ul {
+  padding-left: 1.3em;
+}
+.markdown a {
+  color: #8a5a3b;
+  word-break: break-all;
+}
+.error {
+  margin-top: 6px;
+  color: #c0392b;
+  font-size: 13px;
+}
+
+/* AIの返事に入っていた画像（読み込まずに文字だけ出す） */
+.img-blocked {
+  color: #8b7d6b;
+  font-size: 13px;
+}
+
+/* AIが書いたコード */
+.code {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+.code summary {
+  cursor: pointer;
+  color: #8b7d6b;
+  font-weight: 700;
+}
+.code pre {
+  margin: 6px 0 0;
+  padding: 10px 12px;
+  max-height: 260px;
+  overflow: auto;
+  border-radius: 10px;
+  background: #2b2520;
+  color: #f3e9dc;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Slack に送る前の確認 */
+.confirm {
+  margin: 4px 0;
+  padding: 12px 14px;
+  border: 1px solid #f0c98a;
+  border-radius: 14px;
+  background: #fffaf0;
+}
+.confirm-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: #a5641a;
+}
+.confirm-text {
+  margin: 8px 0 10px;
+  padding: 8px 12px;
+  border-left: 3px solid #e2d6c4;
+  background: #fff;
+  white-space: pre-wrap;
+}
+.confirm-buttons {
+  display: flex;
+  gap: 8px;
+}
+.confirm-buttons button:not(.ghost) {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #8a5a3b;
+  color: #fff;
+  cursor: pointer;
+}
+.confirm-buttons button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.confirm-result {
+  font-size: 13px;
+  color: #8b7d6b;
+}
+
+/* 最初の画面 */
+.empty {
+  margin: auto;
+  text-align: center;
+  color: #6b5d4d;
+}
+.empty-logo {
+  font-size: 40px;
+}
+.examples {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+.examples button {
+  font: inherit;
+  font-size: 14px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid #eee5d8;
+  background: #fff;
+  color: #4a3b2c;
+  cursor: pointer;
+}
+.examples button:hover {
+  background: #fbf4ea;
+}
+
+/* 入力欄 */
+.composer {
+  display: flex;
+  gap: 8px;
+  padding: 14px 20px 20px;
+  border-top: 1px solid #eee5d8;
+}
+.composer input {
+  flex: 1;
+  font: inherit;
+  font-size: 15px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid #e2d6c4;
+  outline: none;
+}
+.composer input:focus {
+  border-color: #c08552;
+}
+.composer button {
+  font: inherit;
+  font-weight: 700;
+  padding: 0 20px;
+  border-radius: 14px;
+  border: none;
+  background: #8a5a3b;
+  color: #fff;
+  cursor: pointer;
+}
+.composer button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.composer {
+  flex-wrap: wrap;
+}
+.composer button.attach {
+  background: #fff;
+  color: #4a3b2c;
+  border: 1px solid #e2d6c4;
+  padding: 0 14px;
+}
+
+/* 添付した画像 */
+.attached {
+  flex-basis: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #4a3b2c;
+}
+.attached img {
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #e2d6c4;
+}
+.attached button.ghost {
+  padding: 2px 10px;
+}
+.sent-image {
+  display: block;
+  max-width: 100%;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+/* ログイン中の表示 */
+.who {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #6b5d4d;
+  padding: 0 4px;
+}
+
+/* ログイン画面 */
+.login {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 20px;
+}
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 32px 28px;
+  border-radius: 20px;
+  background: #fffdf9;
+  box-shadow: 0 10px 40px rgba(60, 40, 20, 0.1);
+  text-align: center;
+}
+.login-card .logo {
+  margin: 0 auto 4px;
+  width: 52px;
+  height: 52px;
+  font-size: 26px;
+}
+.login-card h1 {
+  margin: 0;
+  font-size: 20px;
+}
+.login-card p {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #8b7d6b;
+}
+.login-card input {
+  font: inherit;
+  font-size: 15px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e2d6c4;
+  outline: none;
+}
+.login-card input:focus {
+  border-color: #c08552;
+}
+.login-card button {
+  font: inherit;
+  font-weight: 700;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #8a5a3b;
+  color: #fff;
+  cursor: pointer;
+}
+.login-card button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 画像はこのサイトのものと、添付した画像（data:）だけ読み込む。AIの返事に外の画像URLが混ざっても取りに行かない -->
+    <meta http-equiv="Content-Security-Policy" content="img-src 'self' data: blob:" />
+    <title>アルバイトのアシスタント</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

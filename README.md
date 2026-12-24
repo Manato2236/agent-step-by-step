@@ -47,6 +47,7 @@ AWSのプロファイルを指定するときは `AWS_PROFILE=プロファイル
 | 20 | [AgentCore IdentityとCognitoでなりすましを止めてみた話](https://qiita.com/manaty/items/e3e7a84eb295033bb99e) | [examples/day20](examples/day20) |
 | 21 | [AgentCore Policyでログインユーザーの役割に応じたツール制御を実装してみた話](https://qiita.com/manaty/items/79be8fe02bbf5b9c2812) | [examples/day21](examples/day21) |
 | 22 | [AgentCore IdentityにSlackのトークンを預けてAIエージェントから連絡してみた](https://qiita.com/manaty/items/30503a43c85d9c756148) | [examples/day22](examples/day22) |
+| 24 | [AIエージェントの公開で見落としがちな3つのリスクを検証してみた](https://qiita.com/manaty/items/89a0124506606e131f82) | [examples/day24](examples/day24) |
 
 ## 注意
 
